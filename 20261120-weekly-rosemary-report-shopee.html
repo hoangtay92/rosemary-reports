@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="vi" data-theme="light">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" id="metaColorScheme" />
+<link rel="icon" href="data:," />
+<title>20261120 Doanh thu &amp; tiền nhận về — Rosemary Shopee</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<style>
+:root{
+  --bg:#F5F1EA; --bg2:#EFE9DE; --surface:#FFFFFF; --surface2:#FBF8F2;
+  --ink:#2B2B2B; --ink2:#4A4A44; --muted:#7A766C; --line:#E2DACA; --line2:#D5CBB6;
+  --green:#3F5A4A; --green2:#5E7563; --green-soft:#E4EBE2;
+  --orange:#EE4D2D; --orange-dark:#C93A1F; --orange-soft:#FDECE8;
+  --red:#C0392B; --red-soft:#FBEAE8;
+  --amber:#9A6B12; --amber-soft:#FBF0D3;
+  --gold:#E9C96B; --lav:#ABA3C2;
+  --shadow:0 1px 3px rgba(43,43,43,.07),0 8px 24px rgba(43,43,43,.05);
+  --radius:14px;
+}
+:root[data-theme="dark"]{
+    --bg:#1C1E1B; --bg2:#232622; --surface:#292C28; --surface2:#2F332E;
+    --ink:#F0EDE4; --ink2:#D8D3C6; --muted:#A39E90; --line:#3D403A; --line2:#4A4E46;
+    --green:#9DBFA9; --green2:#7FA38C; --green-soft:#2E3B32;
+    --orange:#FF7A59; --orange-dark:#FF9A85; --orange-soft:#40251F;
+    --red:#F08A7D; --red-soft:#422A26;
+    --amber:#E5C877; --amber-soft:#3D3623;
+    --shadow:0 1px 3px rgba(0,0,0,.35),0 8px 24px rgba(0,0,0,.25);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Be Vietnam Pro",system-ui,sans-serif;font-size:15px;line-height:1.55}
+h1,h2,h3{font-family:"Lora",serif;line-height:1.25;margin:0}
+a{color:var(--green);font-weight:600}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px 64px}
+header{padding:28px 0 8px}
+.eyeline{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:12.5px;color:var(--muted);font-weight:600}
+.pill{display:inline-flex;align-items:center;gap:6px;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:5px 11px;color:var(--ink2)}
+.pill .dot{width:8px;height:8px;border-radius:50%;background:var(--green2)}
+h1{font-size:clamp(26px,4.5vw,38px);font-weight:700;margin:12px 0 6px}
+.sub{color:var(--ink2);max-width:780px;margin:0}
+.verdict{margin-top:18px;background:var(--surface);border:1px solid var(--line);border-left:5px solid var(--green);border-radius:var(--radius);padding:16px 18px;box-shadow:var(--shadow)}
+.verdict p{margin:0}
+.verdict .verdict-list{list-style:none;margin:10px 0 0;padding:0;display:flex;flex-direction:column;gap:8px}
+.verdict .verdict-list li{display:flex;gap:10px;align-items:flex-start}
+.verdict .verdict-num{flex:none;width:24px;height:24px;border-radius:50%;background:var(--green);color:#fff;font-size:12.5px;font-weight:800;display:flex;align-items:center;justify-content:center;margin-top:1px}
+:root[data-theme="dark"] .verdict .verdict-num{color:#16211A}
+.themebar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:14px}
+.themebar .theme-label{font-size:12px;font-weight:700;color:var(--muted);letter-spacing:.05em;text-transform:uppercase}
+.themebar .theme-hint{font-size:12.5px;color:var(--muted)}
+.toggle{display:inline-flex;border:1px solid var(--line2);border-radius:10px;overflow:hidden}
+.toggle button{border:0;background:var(--surface);color:var(--ink2);padding:8px 14px;font-size:13px;font-weight:600;cursor:pointer;min-height:38px}
+.toggle button.on{background:var(--green);color:#fff}
+:root[data-theme="dark"] .toggle button.on{color:#16211A}
+.alert{margin-top:14px;background:var(--amber-soft);border:1px solid var(--amber);border-radius:var(--radius);padding:14px 18px;display:flex;gap:14px;align-items:flex-start}
+.alert .tag{flex:none;background:var(--amber);color:#fff;font-weight:800;font-size:11.5px;letter-spacing:.06em;padding:4px 9px;border-radius:6px;margin-top:2px}
+.alert p{margin:0 0 6px}
+.alert p:last-child{margin-bottom:0}
+.alert b{color:var(--amber)}
+section{margin-top:34px}
+.sec-head{display:flex;flex-wrap:wrap;gap:8px;align-items:baseline;justify-content:space-between;margin-bottom:6px}
+h2{font-size:clamp(20px,3vw,26px)}
+.sec-note{color:var(--muted);font-size:13.5px;margin:0 0 14px;max-width:840px}
+.big2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:760px){.big2{grid-template-columns:1fr}}
+.bignum{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.bignum .k{font-size:12.5px;font-weight:700;color:var(--muted);letter-spacing:.04em;text-transform:uppercase}
+.bignum .v{font-size:clamp(30px,5vw,42px);font-weight:800;margin:6px 0 4px;font-variant-numeric:tabular-nums}
+.bignum .d{font-size:13.5px;color:var(--ink2)}
+.bignum.warn{border-color:var(--amber);background:var(--amber-soft)}
+.bignum.warn .v{color:var(--amber)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(158px,1fr));gap:10px}
+.kpi{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:14px 15px;box-shadow:var(--shadow)}
+.kpi .k{font-size:12px;font-weight:700;color:var(--muted);letter-spacing:.04em;text-transform:uppercase}
+.kpi .v{font-size:24px;font-weight:800;margin:3px 0 1px;font-variant-numeric:tabular-nums}
+.kpi .d{font-size:12.5px;font-weight:600}
+.down{color:var(--red)} .up{color:var(--green)} .flat{color:var(--muted)}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px;box-shadow:var(--shadow)}
+.panel h3{font-size:17px;margin-bottom:10px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:760px){.grid2{grid-template-columns:1fr}}
+.bar-row{display:grid;grid-template-columns:170px 1fr 92px;gap:10px;align-items:center;padding:7px 0;border-bottom:1px dashed var(--line)}
+.bar-row:last-child{border-bottom:0}
+.bar-row .bl{font-weight:600;font-size:13.5px}
+.bar-row .bv{text-align:right;font-weight:700;font-variant-numeric:tabular-nums;font-size:13.5px}
+.bar-track{height:14px;background:var(--bg2);border-radius:7px;overflow:hidden}
+.bar-fill{height:100%;border-radius:7px;background:var(--green2)}
+.bar-fill.orange{background:var(--orange)} .bar-fill.red{background:var(--red)} .bar-fill.gold{background:#C9A227} .bar-fill.lav{background:#ABA3C2}
+.tablebox{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th{text-align:left;font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);padding:11px 14px;border-bottom:2px solid var(--line);background:var(--surface2)}
+td{padding:11px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+tr:last-child td{border-bottom:0}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.mini{font-size:12.5px;color:var(--muted)}
+.tag-soft{display:inline-block;font-size:11.5px;font-weight:700;padding:2px 8px;border-radius:999px;background:var(--green-soft);color:var(--green)}
+.tag-bad{display:inline-block;font-size:11.5px;font-weight:700;padding:2px 8px;border-radius:999px;background:var(--red-soft);color:var(--red)}
+.tag-warn{display:inline-block;font-size:11.5px;font-weight:700;padding:2px 8px;border-radius:999px;background:var(--amber-soft);color:var(--amber)}
+@media(max-width:700px){
+  table.resp thead{display:none}
+  table.resp tr{display:block;border-bottom:2px solid var(--line);padding:6px 0}
+  table.resp td{display:flex;justify-content:space-between;gap:14px;border-bottom:0;padding:6px 14px;text-align:right}
+  table.resp td::before{content:attr(data-l);font-size:12px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.03em;text-align:left}
+}
+.act-list{display:flex;flex-direction:column;gap:9px}
+.act{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:13px 15px;display:grid;grid-template-columns:34px 1fr auto;gap:12px;align-items:start;box-shadow:var(--shadow)}
+.act .n{width:30px;height:30px;border-radius:50%;background:var(--green);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:13.5px}
+:root[data-theme="dark"] .act .n{color:#16211A}
+.act .t{font-weight:600}
+.act .imp{font-size:12px;font-weight:700;white-space:nowrap;padding:4px 9px;border-radius:999px;background:var(--green-soft);color:var(--green)}
+.act .imp.top{background:var(--orange);color:#fff}
+footer{margin-top:40px;border-top:1px solid var(--line);padding-top:16px;color:var(--muted);font-size:13px}
+footer li{margin-bottom:4px}
+:focus-visible{outline:2px solid var(--orange);outline-offset:2px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="eyeline">
+    <span class="pill"><span class="dot"></span>Tiệm thơm Rosemary · <a href="https://shopee.vn/rosemary.perfume" target="_blank" rel="noopener">shopee.vn/rosemary.perfume</a></span>
+    <span class="pill">Kỳ: 1/9 – 19/11/2026</span>
+    <span class="pill">Nguồn: Seller Centre (shop-stats, khuyến mãi, voucher, lý do hủy)</span>
+    <span class="pill">Bản làm lại 20/11/2026 — chỉ 2 số tiền</span>
+  </div>
+  <h1>Doanh thu &amp; tiền nhận về — Rosemary Shopee</h1>
+  <p class="sub">Báo cáo này chỉ trả lời 2 số: <b>(1) doanh thu đơn thành công</b> trên sàn và <b>(2) tiền nhận về sau khi trừ mọi chi phí</b>. Không trình bày số lượng đơn đặt hay số khách.</p>
+  <div class="themebar" aria-label="Chế độ hiển thị">
+    <span class="theme-label">Giao diện</span>
+    <div class="toggle" role="group" aria-label="Chọn chế độ sáng, tối hoặc tự động">
+      <button type="button" data-theme-btn="light" class="on">Sáng</button>
+      <button type="button" data-theme-btn="dark">Tối</button>
+      <button type="button" data-theme-btn="auto">Tự động</button>
+    </div>
+    <span class="theme-hint" id="themeHint">Mặc định: Sáng</span>
+  </div>
+  <div class="verdict">
+    <p><strong>Kết luận:</strong></p>
+    <ol class="verdict-list">
+      <li><span class="verdict-num" aria-hidden="true">1</span><span><strong>Số 1 — Doanh thu đơn thành công tháng 11 đến 19/11: 42,62tr.</strong> Cả giai đoạn 1/9–19/11 là <strong>149,22tr</strong>. Forecast cuối tháng 11: <strong>65,1–67,3tr</strong>.</span></li>
+      <li><span class="verdict-num" aria-hidden="true">2</span><span><strong>Số 2 — Tiền nhận về mới tính được một phần: ~52,69tr trong 21/10–19/11</strong> (đã trừ quảng cáo, voucher, combo đã biết) — <strong>chưa trừ phí nền tảng</strong>, vì sao kê phí chưa lấy được. Đây là mảnh duy nhất còn thiếu để khóa số 2.</span></li>
+      <li><span class="verdict-num" aria-hidden="true">3</span><span><strong>Tiền đang rò ở 2 chỗ:</strong> đơn đặt mà không thành công (tháng 11 mất 6,00tr giữa đặt và thanh toán; riêng 11/11 mất 8,15tr) và hủy đơn (tháng 11: 11,63tr doanh số đặt bị hủy).</span></li>
+    </ol>
+  </div>
+  <div class="alert" role="alert">
+    <span class="tag">THIẾU DỮ LIỆU</span>
+    <div>
+      <p><b>Sao kê phí Tài chính (Thu nhập/Sao kê) chưa xuất được.</b> Mở mục Tài chính → Doanh thu, Shopee hiện popup yêu cầu nhập mật khẩu Shopee để xác minh — trình duyệt đã dừng đúng quy tắc, không nhập mật khẩu thay Hoàng.</p>
+      <p>Vì vậy số 2 bên dưới là <b>tiền nhận về trước phí nền tảng</b> (phí giao dịch, hoa hồng, dịch vụ, vận chuyển, Freeship Xtra). Cần Hoàng nhập mật khẩu trên tab Seller Centre rồi báo để kéo nốt sao kê — khi đó số 2 mới là số cuối cùng.</p>
+    </div>
+  </div>
+</header>
+
+<!-- ============ THE TWO NUMBERS ============ -->
+<section id="twonumbers" aria-label="Hai con số">
+  <div class="big2">
+    <div class="bignum">
+      <div class="k">Số 1 — Doanh thu đơn thành công · 1/9–19/11/2026</div>
+      <div class="v">149,22tr</div>
+      <div class="d">Tháng 9: 51,55tr · Tháng 10: 55,04tr · Tháng 11 (đến 19/11): 42,62tr<br/>Forecast cuối tháng 11: <b>65,1–67,3tr</b></div>
+    </div>
+    <div class="bignum warn">
+      <div class="k">Số 2 — Tiền nhận về sau chi phí · 21/10–19/11/2026 *</div>
+      <div class="v">~52,69tr</div>
+      <div class="d">Đã trừ quảng cáo 3,35tr + voucher 445,5k + combo ~70k.<br/><b>Chưa trừ phí nền tảng</b> — cần sao kê phí để có số cuối.</div>
+    </div>
+  </div>
+  <p class="sec-note" style="margin-top:12px">* Số 2 chỉ tính được cho 21/10–19/11 vì đó là kỳ có đủ số chi phí đã biết. Tháng 9 và tháng 10 chưa có số quảng cáo/voucher theo tháng nên chưa tính được tiền nhận về — cũng sẽ có khi lấy được sao kê.</p>
+</section>
+
+<!-- ============ 1. REVENUE ============ -->
+<section id="revenue" aria-label="Số 1 - Doanh thu đơn thành công">
+  <div class="sec-head"><h2>Số 1 · Doanh thu đơn thành công</h2></div>
+  <p class="sec-note">“Đơn thành công” = đơn đã thanh toán. Doanh số đặt hàng chỉ dùng để đo phần tiền mất giữa lúc đặt và lúc thanh toán.</p>
+  <div class="tablebox">
+    <table class="resp">
+      <thead><tr><th>Kỳ</th><th class="num">Doanh thu đơn thành công</th><th class="num">TB/ngày</th><th class="num">So với tháng trước (theo ngày)</th><th class="num">Doanh số lúc đặt</th><th class="num">Tiền mất giữa đặt → thành công</th></tr></thead>
+      <tbody>
+        <tr><td data-l="Kỳ"><b>Tháng 9</b> (30 ngày)</td><td class="num" data-l="Đơn thành công"><b>51,55tr</b></td><td class="num" data-l="TB/ngày">1,72tr</td><td class="num" data-l="MoM">—</td><td class="num" data-l="Lúc đặt">58,12tr</td><td class="num" data-l="Tiền mất">6,57tr</td></tr>
+        <tr><td data-l="Kỳ"><b>Tháng 10</b> (31 ngày)</td><td class="num" data-l="Đơn thành công"><b>55,04tr</b></td><td class="num" data-l="TB/ngày">1,78tr</td><td class="num" data-l="MoM"><span class="tag-soft">+3,3%</span></td><td class="num" data-l="Lúc đặt">63,03tr</td><td class="num" data-l="Tiền mất">7,99tr</td></tr>
+        <tr><td data-l="Kỳ"><b>Tháng 11</b> (1–19/11, 19 ngày)</td><td class="num" data-l="Đơn thành công"><b>42,62tr</b></td><td class="num" data-l="TB/ngày">2,24tr</td><td class="num" data-l="MoM"><span class="tag-soft">+26,3%</span></td><td class="num" data-l="Lúc đặt">48,63tr</td><td class="num" data-l="Tiền mất">6,00tr</td></tr>
+        <tr><td data-l="Kỳ"><b>Tổng 1/9–19/11</b></td><td class="num" data-l="Đơn thành công"><b>149,22tr</b></td><td class="num" data-l="TB/ngày">—</td><td class="num" data-l="MoM">—</td><td class="num" data-l="Lúc đặt">169,78tr</td><td class="num" data-l="Tiền mất"><b>20,56tr</b></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="grid2" style="margin-top:14px">
+    <div class="panel">
+      <h3>Forecast cuối tháng 11 — doanh thu đơn thành công</h3>
+      <div class="bar-row"><span class="bl">Thận trọng (trừ 11/11)</span><div class="bar-track"><div class="bar-fill gold" style="width:97%"></div></div><span class="bv">65,1tr</span></div>
+      <div class="bar-row"><span class="bl">Cơ sở (tốc độ 19 ngày)</span><div class="bar-track"><div class="bar-fill" style="width:100%"></div></div><span class="bv">67,3tr</span></div>
+      <p class="mini" style="margin:10px 0 0">Còn 11 ngày (21–30/11): cuối tuần 21–22, lương về ~25/11, Black Friday 27/11 — các cú hích này chưa tính vào forecast. So với mục tiêu Q4 (3tr/ngày): tháng 11 đang chạy 2,24tr/ngày (đơn thành công) — vẫn dưới mục tiêu.</p>
+    </div>
+    <div class="panel">
+      <h3>Ngày sale lớn — tiền thành công vs tiền đặt</h3>
+      <div class="bar-row"><span class="bl">9/9 · đặt → thành công</span><div class="bar-track"><div class="bar-fill gold" style="width:77%"></div></div><span class="bv">3,75tr / 4,86tr</span></div>
+      <div class="bar-row"><span class="bl">11/11 · đặt → thành công</span><div class="bar-track"><div class="bar-fill red" style="width:42%"></div></div><span class="bv">5,82tr / 13,98tr</span></div>
+      <p class="mini" style="margin:10px 0 0">11/11 đặt 13,98tr nhưng chỉ thành công 5,82tr — <b>mất 8,15tr trong một ngày</b>. Trừ 11/11, doanh thu đơn thành công/ngày tháng 11 còn ~2,04tr (tính theo đã thanh toán).</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 2. NET ============ -->
+<section id="net" aria-label="Số 2 - Tiền nhận về">
+  <div class="sec-head"><h2>Số 2 · Tiền nhận về sau khi trừ mọi chi phí</h2></div>
+  <p class="sec-note">Công thức: tiền nhận về = doanh thu đơn thành công − quảng cáo − voucher − combo − phí nền tảng (phí giao dịch, hoa hồng, dịch vụ, vận chuyển, Freeship Xtra). Phí nền tảng đang thiếu — xem ghi chú đầu trang.</p>
+  <div class="tablebox">
+    <table class="resp">
+      <thead><tr><th>Khoản (21/10–19/11/2026)</th><th class="num">Số tiền</th><th class="num">% doanh thu đơn thành công</th><th>Ghi chú</th></tr></thead>
+      <tbody>
+        <tr><td data-l="Khoản"><b>Doanh thu đơn thành công</b></td><td class="num" data-l="Số tiền"><b>56,56tr</b></td><td class="num" data-l="%">100%</td><td data-l="Ghi chú">Kỳ 21/10–19/11 (30 ngày)</td></tr>
+        <tr><td data-l="Khoản">− Quảng cáo (GMV Max + quảng cáo cửa hàng)</td><td class="num" data-l="Số tiền">−3,35tr</td><td class="num" data-l="%">5,9%</td><td data-l="Ghi chú">GMV Max tùy chỉnh 3,23tr → 45,53tr doanh số (ROAS 14,11); 124k còn lại 0 doanh số</td></tr>
+        <tr><td data-l="Khoản">− Voucher shop + Voucher Thông Minh</td><td class="num" data-l="Số tiền">−445,5k</td><td class="num" data-l="%">0,8%</td><td data-l="Ghi chú">Chỉ có số 13–19/11; Voucher Thông Minh tốn 185,3k (15,6% doanh số gắn mã)</td></tr>
+        <tr><td data-l="Khoản">− Giảm giá combo “Mua nhiều giảm nhiều”</td><td class="num" data-l="Số tiền">~ −70k</td><td class="num" data-l="%">0,1%</td><td data-l="Ghi chú">Ước tính (mức 3% × 2,34tr, 14–19/11) — trang Seller Centre không hiển thị số này</td></tr>
+        <tr><td data-l="Khoản">− Phí nền tảng (giao dịch, hoa hồng, dịch vụ, vận chuyển, Freeship Xtra)</td><td class="num" data-l="Số tiền"><span class="tag-warn">Chưa có — cần sao kê</span></td><td class="num" data-l="%">—</td><td data-l="Ghi chú">Nằm trong sao kê phí Tài chính</td></tr>
+        <tr><td data-l="Khoản"><b>= Tiền nhận về trước phí nền tảng</b></td><td class="num" data-l="Số tiền"><b>~52,69tr</b></td><td class="num" data-l="%">93,2%</td><td data-l="Ghi chú"><b>Chưa phải số cuối</b> — sẽ thấp hơn sau khi trừ phí nền tảng</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="sec-note" style="margin-top:10px">Trợ giá Shopee (phần Shopee bù cho chương trình giảm giá) chiếm ~18–20% doanh số lúc đặt (tháng 9: 11,31tr; tháng 10: 11,35tr; 21/10–19/11: 13,37tr) — đây là tiền Shopee trả thay khách, không phải chi phí của shop, nên không trừ ở đây; phí nền tảng tính trên tổng giá trị đơn sẽ thể hiện trong sao kê.</p>
+</section>
+
+<!-- ============ 3. LEAKS ============ -->
+<section id="leaks" aria-label="Tiền đang rò ở đâu">
+  <div class="sec-head"><h2>Tiền đang rò ở đâu</h2></div>
+  <p class="sec-note">Mọi rò rỉ dưới đây đều quy ra tiền — không tính bằng số đơn.</p>
+  <div class="grid2">
+    <div class="panel">
+      <h3>Hủy đơn — doanh số đặt bị hủy</h3>
+      <div class="bar-row"><span class="bl">Tháng 9</span><div class="bar-track"><div class="bar-fill red" style="width:100%"></div></div><span class="bv">11,99tr</span></div>
+      <div class="bar-row"><span class="bl">Tháng 10</span><div class="bar-track"><div class="bar-fill red" style="width:84%"></div></div><span class="bv">10,12tr</span></div>
+      <div class="bar-row"><span class="bl">Tháng 11 (1–19/11)</span><div class="bar-track"><div class="bar-fill red" style="width:97%"></div></div><span class="bv">11,63tr</span></div>
+      <p class="mini" style="margin:10px 0 0">Lý do hủy 21/10–19/11 (33 đơn): “Lý do khác” 12 · “Thay đổi đơn hàng” 10 · “Chưa được thanh toán” (hệ thống tự hủy) 6 · đổi địa chỉ/sđt 2 · 3 lý do lẻ mỗi 1. Nhóm “muốn sửa đơn để đặt lại” (thay đổi đơn 10 + muốn thay đổi sản phẩm 1) = 1/3 số đơn hủy — khách hủy để đặt lại, không phải bỏ mua.</p>
+    </div>
+    <div class="panel">
+      <h3>Chi phí đang tốn mà không ra tiền</h3>
+      <div class="bar-row"><span class="bl">Ads 0 doanh số (21/10–19/11)</span><div class="bar-track"><div class="bar-fill red" style="width:12%"></div></div><span class="bv">124k</span></div>
+      <div class="bar-row"><span class="bl">Voucher Thông Minh (13–19/11)</span><div class="bar-track"><div class="bar-fill orange" style="width:19%"></div></div><span class="bv">185,3k / 1,19tr</span></div>
+      <div class="bar-row"><span class="bl">Voucher ROSE25 (13–19/11)</span><div class="bar-track"><div class="bar-fill gold" style="width:1%"></div></div><span class="bv">0đ · 0 đơn</span></div>
+      <p class="mini" style="margin:10px 0 0">Voucher Thông Minh tốn 15,6% trên doanh số gắn mã — đắt gấp ~4 lần voucher shop (4,3%). ROSE25 nhận 15 lượt mà 0 đơn. Hai loại quảng cáo còn lại (GMV Max tự động + quảng cáo cửa hàng) tốn 124k mà 0 doanh số.</p>
+    </div>
+  </div>
+  <div class="panel" style="margin-top:14px">
+    <h3>Rủi ro tập trung — tiền dồn vào 1 mã</h3>
+    <p style="margin:0">DIP chiếm <b>17,08tr / 59,68tr</b> doanh thu đơn thành công 21/10–19/11 (<b>28,6%</b>); tính theo doanh số lúc đặt là 31,5%. Tháng 9 mã dẫn đầu còn là Odyssey (11,69tr), DIP chỉ 5,02tr — chỉ trong 2 tháng, gần 1/3 tiền của shop phụ thuộc vào 1 mã.</p>
+  </div>
+</section>
+
+<!-- ============ 4. ACTIONS ============ -->
+<section id="actions" aria-label="Hành động">
+  <div class="sec-head"><h2>Hành động — xếp theo tác động lên tiền nhận về</h2></div>
+  <div class="act-list">
+    <div class="act"><span class="n">1</span><div><div class="t">Lấy sao kê phí để khóa số 2 (tiền nhận về cuối cùng)</div><div class="mini">Shopee yêu cầu nhập mật khẩu trên tab Seller Centre — Hoàng nhập trực tiếp. Có sao kê sẽ có: phí giao dịch, hoa hồng, dịch vụ, vận chuyển, Freeship Xtra, tỉ lệ phí/doanh thu từng tháng và forecast tiền nhận về cuối tháng 11.</div></div><span class="imp top">Khóa số 2</span></div>
+    <div class="act"><span class="n">2</span><div><div class="t">Giữ lại tiền đang mất vì hủy đơn và đơn không thành công</div><div class="mini">Tháng 11 mất 6,00tr giữa đặt và thành công + 11,63tr doanh số đặt bị hủy. Chat trả lời nhanh (hiện TB 43 phút, mục tiêu dưới 15 phút) để khách sửa đơn trước khi hủy; nhắc khách áp voucher trước khi đặt.</div></div><span class="imp top">Giữ ~8–11tr/tháng</span></div>
+    <div class="act"><span class="n">3</span><div><div class="t">Cắt chi phí không ra tiền: tắt ROSE25, xem lại Voucher Thông Minh, dừng 2 loại ads 0 doanh số</div><div class="mini">Voucher Thông Minh 185,3k cho 1,19tr doanh số (15,6%); GMV Max tự động + quảng cáo cửa hàng tốn 124k, 0 doanh số. Giữ ROSE10K (hiệu quả nhất: 9 đơn, 3,52tr) và ROSE30K (kéo đơn to 1,2tr/người).</div></div><span class="imp">Giảm chi phí</span></div>
+    <div class="act"><span class="n">4</span><div><div class="t">Đẩy combo “Mua nhiều giảm nhiều” lên trang shop</div><div class="mini">Mới 5 đơn/6 ngày (2,34tr) dù chi phí giảm giá chỉ ~3–4% — cần hiển thị (banner, mô tả, ghim) thì mới ra tiền.</div></div><span class="imp">Tăng doanh thu</span></div>
+    <div class="act"><span class="n">5</span><div><div class="t">Quyết định nạp quảng cáo 5tr/tháng (đang chờ chốt)</div><div class="mini">GMV Max tùy chỉnh ROAS 14,11 (45,53tr doanh số trên 3,23tr chi phí) vẫn hiệu quả; số dư hiện 0đ, 20 chiến dịch đã dừng — mỗi ngày chậm là một ngày mất nguồn doanh thu lớn nhất (68% doanh số lúc đặt gắn với quảng cáo).</div></div><span class="imp">Tăng doanh thu</span></div>
+  </div>
+</section>
+
+<footer>
+  <p><strong>Nguồn số liệu</strong></p>
+  <ul>
+    <li>Shop-stats Seller Centre: 1–30/9/2026, 1–31/10/2026, 21/10–19/11/2026 (đã kiểm chứng: tổng theo ngày khớp dòng tổng file; tháng 10 và file 21/10–19/11 khớp hoàn toàn ở 21–31/10).</li>
+    <li>Khuyến mãi + voucher: file discount/voucher 13–19/11/2026.</li>
+    <li>Lý do hủy: file Order.cancellation 21/10–19/11/2026 — 33 đơn duy nhất.</li>
+    <li>Top sản phẩm: bảng Hiệu quả sản phẩm, đơn đã xác nhận, 21/10–19/11/2026.</li>
+  </ul>
+  <p><strong>Phương pháp &amp; lưu ý</strong></p>
+  <ul>
+    <li>“Đơn thành công” = đơn đã thanh toán. “Doanh số lúc đặt” chỉ dùng để đo tiền mất giữa đặt và thành công.</li>
+    <li>Tiền nhận về = doanh thu đơn thành công − quảng cáo − voucher − combo − phí nền tảng. Phí nền tảng chưa có vì thiếu sao kê — không ước tính theo trí nhớ.</li>
+    <li>Tiền giảm giá combo không hiển thị trên trang Seller Centre — con số ~70k là ước tính (mức 3% × 2,34tr).</li>
+    <li>Voucher và combo có trùng lặp attribution (một đơn vừa dùng voucher vừa thuộc combo) — không cộng 2 con số này với nhau.</li>
+  </ul>
+  <p>Tiệm thơm Rosemary · shopee.vn/rosemary.perfume · Báo cáo phân tích doanh số (bản làm lại — chỉ 2 số tiền) · 20/11/2026</p>
+</footer>
+
+</div>
+<script>
+(function(){
+  var root=document.documentElement;
+  var hint=document.getElementById('themeHint');
+  function setTheme(mode){
+    if(mode==='auto'){
+      var dark=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches;
+      root.setAttribute('data-theme',dark?'dark':'light');
+      hint.textContent='Đang theo hệ thống';
+    }else{
+      root.setAttribute('data-theme',mode);
+      hint.textContent=mode==='dark'?'Đang dùng: Tối':'Mặc định: Sáng';
+    }
+    document.querySelectorAll('[data-theme-btn]').forEach(function(b){
+      b.classList.toggle('on',b.getAttribute('data-theme-btn')===mode);
+    });
+  }
+  document.querySelectorAll('[data-theme-btn]').forEach(function(b){
+    b.addEventListener('click',function(){setTheme(b.getAttribute('data-theme-btn'));});
+  });
+  setTheme('light');
+})();
+</script>
+</body>
+</html>
